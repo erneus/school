@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"></title>
+    <title>Western Secondary School - Apply Now</title>
+</head>
+<!-- The following code is for the "Apply Now" page of Western Secondary School. It includes a form for prospective students to submit their application details. -->
+<body>
+
+    <main>
+        <h1>Apply Now</h1>
+        <p>Thank you for your interest in Western Secondary School. To apply, please fill out the application form below and submit it along with the required documents.</p>
+        
+        <form action="submit_application.php" method="post">
+            <label for="fullName">Full Name:</label><br>
+            <input type="text" id="fullName" name="fullName" required><br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" required><br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="50" required></textarea><br><br>
+
+            <label for="Passports">Upload Required Passports:</label><br>
+            <input type="file" id="Passports" name="Passports[]" multiple required><br><br>
+
+            <input type="submit" value="Submit Application">
+        </form>
+    <a href="index.html">Home Page</a>
+</body>
+</html>
